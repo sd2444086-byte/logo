@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#155eef">
+  <meta name="description" content="E-उधार - आपके व्यवसाय का भरोसेमंद साथी">
+  <title>E-उधार | आपके व्यवसाय का भरोसेमंद साथी</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <style>
+    :root{--blue:#155eef;--blue2:#0b4bc4;--ink:#152238;--muted:#667085;--line:#e6eaf0;--bg:#f5f8ff;--white:#fff;--green:#159455;--red:#d92d20}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
+    .splash{position:fixed;inset:0;background:#fff;display:grid;place-items:center;z-index:10;animation:hide .4s ease 1s forwards}.splash b{font-size:38px;color:var(--blue);letter-spacing:.3px}.splash small{display:block;text-align:center;color:var(--muted);font-size:13px;margin-top:8px}@keyframes hide{to{opacity:0;visibility:hidden}}
+    header{background:linear-gradient(135deg,#155eef,#3478f6);color:#fff;padding:22px 18px 28px;border-radius:0 0 25px 25px;position:relative;overflow:hidden}
+    header:after{content:"E-उधार";position:absolute;right:-8px;bottom:-16px;font-size:72px;font-weight:900;color:#ffffff12;pointer-events:none}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:23px;font-weight:850}.tag{font-size:12px;opacity:.9;margin-top:2px}.pill{background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:8px 12px;color:#fff}
+    .welcome{margin-top:24px;font-size:14px;opacity:.9}.headline{font-size:25px;font-weight:800;margin-top:5px}.wrap{max-width:760px;margin:auto;padding:16px 14px 95px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:-4px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:0 5px 18px #1c3b6810}.stat small{color:var(--muted)}.stat strong{display:block;font-size:24px;margin-top:5px}.stat .sub{font-size:11px;color:var(--muted)}
+    .sectionhead{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.sectionhead h2{font-size:18px;margin:0}.primary,.secondary,.danger{border:0;border-radius:12px;padding:12px 15px;font-weight:750;font-size:14px;cursor:pointer}.primary{background:var(--blue);color:#fff}.primary:active{background:var(--blue2)}.secondary{background:#edf3ff;color:var(--blue)}.danger{background:#fff0ef;color:var(--red)}
+    .panel h3{margin:0 0 14px;font-size:17px}.field{margin-bottom:13px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid #d8deea;border-radius:11px;padding:12px;font:inherit;font-size:14px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #155eef18}.field textarea{min-height:76px;resize:vertical}.hint{font-size:11px;color:var(--muted);margin-top:5px}
+    .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:10px;margin-top:16px}.actions>*{flex:1}.hidden{display:none!important}
+    .customer{padding:14px 0;border-bottom:1px solid var(--line)}.customer:last-child{border:0}.customerrow{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.customer b{font-size:15px}.customer small{display:block;color:var(--muted);margin-top:4px}.amount{font-weight:800;color:var(--blue);white-space:nowrap}.empty{text-align:center;color:var(--muted);padding:25px 10px;font-size:14px}
+    .search{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;margin-bottom:8px}.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:9px 8px calc(9px + env(safe-area-inset-bottom));z-index:4}.nav button{border:0;background:transparent;color:var(--muted);font-size:11px;padding:7px 12px;border-radius:10px}.nav button.active{background:#edf3ff;color:var(--blue);font-weight:800}.nav span{display:block;font-size:18px;margin-bottom:2px}
+    .preview{background:#f0f7ff;border:1px solid #dceaff;border-radius:13px;padding:13px;font-size:13px;line-height:1.65;white-space:pre-wrap}.toast{position:fixed;bottom:82px;left:50%;transform:translateX(-50%);background:#172b4d;color:#fff;padding:11px 16px;border-radius:12px;font-size:13px;z-index:8;box-shadow:0 5px 20px #0002}
+    .muted{color:var(--muted)}.rowbtn{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.rowbtn button{padding:8px 11px;font-size:12px}.foot{text-align:center;color:var(--muted);font-size:11px;margin:20px 0}
+    @media(max-width:430px){.formgrid{grid-template-columns:1fr}.headline{font-size:22px}.stat strong{font-size:21px}}
+  </style>
+</head>
+<body>
+  <div class="splash"><div><b>E-उधार</b><small>आपके व्यवसाय का भरोसेमंद साथी</small></div></div>
+  <header>
+    <div class="top"><div><div class="brand">E-उधार</div><div class="tag">आपके व्यवसाय का भरोसेमंद साथी</div></div><button class="pill" id="installBtn" hidden>ऐप इंस्टॉल करें</button></div>
+    <div class="welcome">नमस्ते! आपका स्वागत है</div><div class="headline">उधार का हिसाब अब आसान</div>
+  </header>
+  <main class="wrap">
+    <section id="dashboard">
+      <div class="stats">
+        <div class="stat"><small>कुल ग्राहक</small><strong id="totalCustomers">0</strong><div class="sub">सेव किए गए ग्राहक</div></div>
+        <div class="stat"><small>कुल बकाया उधार</small><strong id="totalDue">₹0</strong><div class="sub">अभी तक बाकी राशि</div></div>
+      </div>
+      <div class="sectionhead"><h2>ग्राहक</h2><button class="primary" onclick="showForm()">＋ नया ग्राहक</button></div>
+      <div class="panel">
+        <input class="search" id="searchBox" placeholder="ग्राहक का नाम या मोबाइल खोजें..." oninput="renderCustomers()">
+        <div id="customerList"></div>
+      </div>
+    </section>
+
+    <section id="addSection" class="hidden">
+      <div class="sectionhead"><h2>नया ग्राहक जोड़ें</h2></div>
+      <div class="panel">
+        <form id="customerForm">
+          <div class="field"><label for="custName">ग्राहक का नाम *</label><input id="custName" required placeholder="जैसे: राहुल कुमार"></div>
+          <div class="field"><label for="custPhone">मोबाइल नंबर *</label><input id="custPhone" required inputmode="numeric" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर"></div>
+          <div class="field"><label for="items">खरीदे गए सामान का नाम *</label><textarea id="items" required placeholder="जैसे: चावल 5 किलो, तेल 2 लीटर"></textarea></div>
+          <div class="formgrid">
+            <div class="field"><label for="amount">उधार की राशि (₹) *</label><input id="amount" required type="number" min="1" step="0.01" placeholder="जैसे: 850"></div>
+            <div class="field"><label for="dueDate">जमा करने की आखिरी तारीख *</label><input id="dueDate" required type="date"></div>
+          </div>
+          <div class="hint">भेजें दबाने पर WhatsApp खुलेगा। वहाँ हरे Send बटन को दबाकर मैसेज भेजें।</div>
+          <div class="actions"><button class="primary" type="submit">भेजें</button><button class="secondary" type="button" onclick="cancelForm()">रद्द करें</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="detailSection" class="hidden">
+      <div class="sectionhead"><h2>ग्राहक का विवरण</h2><button class="secondary" onclick="showDashboard()">वापस</button></div>
+      <div class="panel" id="detailContent"></div>
+    </section>
+    <div class="foot">E-उधार • आपका व्यवसाय, आपका हिसाब</div>
+  </main>
+  <nav class="nav"><button class="active" id="navHome" onclick="showDashboard()"><span>⌂</span>होम</button><button onclick="showForm()"><span>＋</span>नया ग्राहक</button><button onclick="backupData()"><span>⇩</span>बैकअप</button><button onclick="document.getElementById('restoreFile').click()"><span>⇧</span>रिस्टोर</button></nav>
+  <input id="restoreFile" type="file" accept="application/json" hidden onchange="restoreData(event)">
+  <div id="toast" class="toast hidden"></div>
+<script>
+const STORE_KEY = "e_udhar_customers_v2";
+let customers = loadCustomers();
+let deferredInstall = null;
+function loadCustomers(){try{return JSON.parse(localStorage.getItem(STORE_KEY)||"[]")}catch(e){return []}}
+function saveCustomers(){localStorage.setItem(STORE_KEY,JSON.stringify(customers));updateStats();renderCustomers()}
+function money(n){return "₹"+Number(n||0).toLocaleString("en-IN",{maximumFractionDigits:2})}
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.remove("hidden");setTimeout(()=>t.classList.add("hidden"),2600)}
+function updateStats(){document.getElementById("totalCustomers").textContent=customers.length;document.getElementById("totalDue").textContent=money(customers.reduce((a,c)=>a+Number(c.balance||0),0))}
+function showSection(id){["dashboard","addSection","detailSection"].forEach(x=>document.getElementById(x).classList.toggle("hidden",x!==id));document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));if(id==="dashboard")document.getElementById("navHome").classList.add("active");window.scrollTo(0,0)}
+function showDashboard(){showSection("dashboard");renderCustomers()}
+function showForm(){document.getElementById("customerForm").reset();document.getElementById("dueDate").value=new Date(Date.now()+7*86400000).toISOString().slice(0,10);showSection("addSection")}
+function cancelForm(){document.getElementById("customerForm").reset();showDashboard()}
+function dateHi(d){if(!d)return "";return new Date(d+"T00:00:00").toLocaleDateString("hi-IN")}
+function buildMessage(c){return `नमस्ते ${c.name} जी,\n\nआपने हमारे व्यवसाय से ये सामान खरीदा है:\n${c.items}\n\nकुल उधार राशि: ${money(c.balance)}\n\nकृपया करके ${dateHi(c.dueDate)} तक राशि जमा कर दें।\n\nधन्यवाद! 🙏\nE-उधार`}
+function renderCustomers(){const box=document.getElementById("customerList");const q=(document.getElementById("searchBox").value||"").toLowerCase();const list=customers.filter(c=>c.name.toLowerCase().includes(q)||c.phone.includes(q));if(!list.length){box.innerHTML='<div class="empty">अभी कोई ग्राहक नहीं है।<br>＋ नया ग्राहक दबाकर शुरुआत करें।</div>';return}box.innerHTML=list.map(c=>`<div class="customer"><div class="customerrow"><div><b>${safe(c.name)}</b><small>${safe(c.phone)} · जमा तारीख: ${dateHi(c.dueDate)}</small></div><div class="amount">${money(c.balance)}</div></div><div class="rowbtn"><button class="secondary" onclick="viewCustomer('${c.id}')">विवरण</button><button class="secondary" onclick="sendReminder('${c.id}')">WhatsApp</button></div></div>`).join("")}
+document.getElementById("customerForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("custName").value.trim(),phone=document.getElementById("custPhone").value.trim(),items=document.getElementById("items").value.trim(),amount=Number(document.getElementById("amount").value),dueDate=document.getElementById("dueDate").value;if(!/^[6-9]\d{9}$/.test(phone)){toast("कृपया सही 10 अंकों का मोबाइल नंबर डालें।");return}if(!name||!items||!amount||amount<=0||!dueDate){toast("सभी जानकारी सही से भरें।");return}const c={id:Date.now().toString(),name,phone,items,balance:amount,dueDate,createdAt:new Date().toISOString()};customers.unshift(c);saveCustomers();showDashboard();const url="https://wa.me/91"+phone+"?text="+encodeURIComponent(buildMessage(c));window.open(url,"_blank");toast("ग्राहक सेव हो गया। WhatsApp में Send दबाएँ।")});
+function sendReminder(id){const c=customers.find(x=>x.id===id);if(!c)return;window.open("https://wa.me/91"+c.phone+"?text="+encodeURIComponent(buildMessage(c)),"_blank")}
+function viewCustomer(id){const c=customers.find(x=>x.id===id);if(!c)return;document.getElementById("detailContent").innerHTML=`<h3>${safe(c.name)}</h3><p class="muted">मोबाइल: ${safe(c.phone)}</p><p><b>सामान:</b><br>${safe(c.items)}</p><p><b>बाकी राशि:</b> <span class="amount">${money(c.balance)}</span></p><p><b>जमा करने की तारीख:</b> ${dateHi(c.dueDate)}</p><div class="actions"><button class="primary" onclick="sendReminder('${c.id}')">WhatsApp रिमाइंडर</button><button class="danger" onclick="deleteCustomer('${c.id}')">ग्राहक हटाएँ</button></div>`;showSection("detailSection")}
+function deleteCustomer(id){if(!confirm("क्या आप इस ग्राहक को हटाना चाहते हैं?"))return;customers=customers.filter(c=>c.id!==id);saveCustomers();showDashboard();toast("ग्राहक हटा दिया गया।")}
+function backupData(){const blob=new Blob([JSON.stringify(customers,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="e-udhar-backup.json";a.click();URL.revokeObjectURL(a.href)}
+function restoreData(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const data=JSON.parse(r.result);if(!Array.isArray(data))throw Error();customers=data;saveCustomers();toast("बैकअप वापस आ गया।")}catch(err){toast("यह बैकअप फाइल सही नहीं है।")}};r.readAsText(f);e.target.value=""}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;const b=document.getElementById("installBtn");b.hidden=false;b.onclick=async()=>{deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;b.hidden=true}})
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}
+updateStats();renderCustomers();
+</script>
+</body>
+</html>
